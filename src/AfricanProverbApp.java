@@ -8,7 +8,7 @@ public class AfricanProverbApp extends JFrame {
     private JTextArea genreArea;
     private JTextArea insightArea;
 
-    // 15 African proverb-based stories
+    // African proverb-based stories
     private final String[][] stories = {
             {"Wisdom", "A child who is not embraced by the village will burn it down to feel its warmth."},
             {"Leadership", "He who thinks he is leading but has no one following is only taking a walk."},
@@ -33,7 +33,7 @@ public class AfricanProverbApp extends JFrame {
         setDefaultCloseOperation(EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
-        // Make layout responsive
+        // layout responsive
         setLayout(new BorderLayout());
 
         JTabbedPane tabs = new JTabbedPane();
